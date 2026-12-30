@@ -87,6 +87,11 @@ original scoping spec and is kept as history. The `ROADMAP-*.md` files are the
 per-version scopes and are also historical once shipped. Multiplayer hosting is covered
 in [`docs/MULTIPLAYER-DEPLOY.md`](./docs/MULTIPLAYER-DEPLOY.md).
 
+## Contributing
+
+Bug reports and pull requests are welcome. See the
+[contributing guide](https://github.com/lakesidegamedev/.github/blob/main/CONTRIBUTING.md).
+
 ## License
 
 [PolyForm Noncommercial 1.0.0](./LICENSE.md). The source is available to read, learn from,
